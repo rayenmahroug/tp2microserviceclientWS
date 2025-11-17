@@ -26,7 +26,12 @@ public class ClientWS {
 
         System.out.println("\n--- 3. Test de GetComptes (Liste) ---");
         for (Compte c : proxy.getComptes()) {
-
+            git init
+            git add .
+            git commit -m "first commit"
+            git branch -M main
+            git remote add origin https://github.com/rayenmahroug/tp2microserviceclientWS.git
+            git push -u origin main
             System.out.println("   > Compte " + c.getCode() + ", Solde: " + c.getSolde());
         }
     }
